@@ -162,3 +162,4 @@ ESC pauses the game.
    ![image](https://github.com/user-attachments/assets/ac942206-288a-41b1-89e5-909d2dda3e63)
    Game Over screen appears when an enemy hits the left boundary
 
+## Evaluation
