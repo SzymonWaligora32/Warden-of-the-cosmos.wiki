@@ -68,3 +68,7 @@ The fate of the galaxy rests in your hands. Fight valiantly, Warden. Defend the 
   * Bosses.
   * Projectiles.
 * Explosions or destruction animations for enemies and bosses.
+
+## Design
+![Diagram 1](https://github.com/user-attachments/assets/705887ce-2523-4ed2-a79e-fb50c1ea1f25)
+![Diagram 2](https://github.com/user-attachments/assets/6315bbc3-2c11-49c9-80bb-29f5909e5932)
