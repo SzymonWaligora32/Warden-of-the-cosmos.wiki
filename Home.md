@@ -20,9 +20,9 @@ The fate of the galaxy rests in your hands. Fight valiantly, Warden. Defend the 
 
 **Enemies**
 * 3 Enemy types
-  * Enemy1: Moderate speed, Moderate health.
-  * Enemy2: Slower speed, High Health.
-  * Enemy3: Fastest speed, Low health.
+  * Enemy 1: Moderate speed, Moderate health.
+  * Enemy 2: Slower speed, High Health.
+  * Enemy 3: Fastest speed, Low health.
 * Enemies fire projectiles when in front of the player (on the same Y-axis).
 * Enemies will spawn on the right side of the screen and move towards the left side of the screen while moving up and down.
 * If enemies reach escape (hit the left side of the screen) the player will lose.
