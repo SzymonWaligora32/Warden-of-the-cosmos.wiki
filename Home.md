@@ -72,3 +72,4 @@ The fate of the galaxy rests in your hands. Fight valiantly, Warden. Defend the 
 ## Design
 ![Diagram 1](https://github.com/user-attachments/assets/705887ce-2523-4ed2-a79e-fb50c1ea1f25)
 ![Diagram 2](https://github.com/user-attachments/assets/6315bbc3-2c11-49c9-80bb-29f5909e5932)
+![image](https://github.com/user-attachments/assets/0b3a62e8-688a-4602-93ff-d93ce9aaa45a)
