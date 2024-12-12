@@ -73,3 +73,48 @@ The fate of the galaxy rests in your hands. Fight valiantly, Warden. Defend the 
 ![Diagram 1](https://github.com/user-attachments/assets/705887ce-2523-4ed2-a79e-fb50c1ea1f25)
 ![Diagram 2](https://github.com/user-attachments/assets/6315bbc3-2c11-49c9-80bb-29f5909e5932)
 ![image](https://github.com/user-attachments/assets/0b3a62e8-688a-4602-93ff-d93ce9aaa45a)
+
+## Testing
+
+###Player Controls
+* Test all movement directions (up, down, left, right) and ensure responsiveness.
+* Test shooting projectiles and check if they behave as expected (travel direction, speed, collision).
+
+###Health System
+* Test if the health bar decreases correctly when the player takes damage.
+* Test if the player dies when health reaches zero, triggering the Game Over screen.
+* Test healing (50% chance for heal).
+
+###Enemy Behaviour
+* Test if enemies spawn correctly for all waves.
+* Test different enemy types follow their defined behaviour (speed and HP).
+* Test collisions between enemies and projectiles (both player and enemy projectiles).
+
+###Boss Mechanics
+* Test if the boss spawns after all waves are completed..
+* Test boss projectile shooting timing.
+* Test if Level Cleared menu pops up after killing the boss.
+
+###Collision Detection
+* Test if player projectiles destroy enemies upon collision.
+* Test if enemies upon exiting the screen trigger Game Over.
+* Test collisions between enemy projectiles and the player.
+
+###Main Menu
+* Test the Main Menu and Level Selection are navigable.
+
+###Level Cleared Screen:
+* Test the Level Cleared screen appears only after the boss is defeated.
+* Test "Next Level" button to load the next scene.
+* Test if "Back to Menu" returns to the Main Menu.
+
+###Pause Menu:
+* Test if ESC pauses the game.
+* Test if "Resume Game" resumes gameplay.
+* Test the functionality of "Restart Level" and "Back to Menu" buttons.
+
+###Game Over Screen:
+* Test if the Game Over screen appears when:
+  * Player health reaches zero health.
+  * An enemy hits the left boundary.
+
