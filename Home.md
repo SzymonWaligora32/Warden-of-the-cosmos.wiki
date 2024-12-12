@@ -11,6 +11,8 @@ The fate of the galaxy rests in your hands. Fight valiantly, Warden. Defend the 
 
 ## Features and Requirements
 
+### Gameplay Mechanics
+
 **Player**
 * Control the spaceship with keyboard (arrows or WASD).
 * Shoot projectiles with a cooldown to attack enemies (g to shoot).
@@ -35,3 +37,34 @@ The fate of the galaxy rests in your hands. Fight valiantly, Warden. Defend the 
 * Taking damage removes one heart, turning it dark.
 * Player loses when all hearts are lost.
 
+### UI and Navigation
+
+**Main Menu**
+* Title screen with the game logo and 2 buttons: "Level selection" and "Quit Game".
+* Level selection screen displays unlocked levels.
+
+**In-Game UI**
+* Health hearts at the top-left corner.
+* Level Cleared screen with buttons:
+  * Next Level (not on the final level).
+  * Back to Menu.
+  * Quit Game.
+* Game Over screen with buttons:
+  * Try Again.
+  * Back to Menu.
+  * Quit Game.
+* Pause menu triggered by ESC key:
+  * Continue.
+  * Restart Level.
+  * Back to Menu.
+  * Quit Game.
+
+### Graphics and Visuals
+
+* 2D backgrounds for each level with parallax scrolling effect.
+* Distinct sprite assets for:
+  * Player spaceship.
+  * Enemy types.
+  * Bosses.
+  * Projectiles.
+* Explosions or destruction animations for enemies and bosses.
