@@ -78,43 +78,87 @@ The fate of the galaxy rests in your hands. Fight valiantly, Warden. Defend the 
 
 **Player Controls**
 * Test all movement directions (up, down, left, right) and ensure responsiveness.
+![image](https://github.com/user-attachments/assets/28839e8e-6c56-43f8-b55e-59c6343ac47e)
+All movement works
 * Test shooting projectiles and check if they behave as expected (travel direction, speed, collision).
+![image](https://github.com/user-attachments/assets/34890f17-1396-48ab-8b62-1a8ec88fcc70)
+Shooting projectiles behave as expected.
 
 **Health System**
 * Test if the health bar decreases correctly when the player takes damage.
+![image](https://github.com/user-attachments/assets/fee8cb99-6a75-4fd2-baa2-5838f669f7f2)
+The health bar decreases correctly when the player takes damage.
 * Test if the player dies when health reaches zero, triggering the Game Over screen.
+![image](https://github.com/user-attachments/assets/db128273-3ded-4a08-9a09-0a1b2e7ec476)
+Player dies when health reaches zero, triggering the Game Over screen.
 * Test healing (50% chance for heal).
+![image](https://github.com/user-attachments/assets/aaf0ccf2-1a79-4e68-84d6-96db3545e8c7)
+Healing works
 
 **Enemy Behaviour**
 * Test if enemies spawn correctly for all waves.
-* Test different enemy types follow their defined behaviour (speed and HP).
-* Test collisions between enemies and projectiles (both player and enemy projectiles).
+![image](https://github.com/user-attachments/assets/283146fa-4400-4d58-8ed4-1ef5872c09b0)
+![image](https://github.com/user-attachments/assets/a3ba5a17-37ea-47f6-a696-8dd674a49069)
+![image](https://github.com/user-attachments/assets/d23310b8-184d-4a7c-8085-18b8f551774e)
+Enemies spawn correctly for all waves.
 
 **Boss Mechanics**
-* Test if the boss spawns after all waves are completed..
+* Test if the boss spawns after all waves are completed.
+![image](https://github.com/user-attachments/assets/2aab5b0e-aa82-4f63-ae37-3bb4a754d14f)
+Boss spawns after all waves are completed.
 * Test boss projectile shooting timing.
+![image](https://github.com/user-attachments/assets/f366cfa9-dff9-4733-9d5d-64a8bac133e2)
+Correct boss projectile shooting timing.
 * Test if Level Cleared menu pops up after killing the boss.
+![image](https://github.com/user-attachments/assets/24ea9bd7-9ffa-4b34-aa5a-cb4ada91df9a)
+Level Cleared menu pops up after killing the boss.
 
 **Collision Detection**
 * Test if player projectiles destroy enemies upon collision.
+![image](https://github.com/user-attachments/assets/0d7d6f68-e8f9-4c2a-babf-e3233e238b3e)
+Player projectiles destroy enemies upon collision.
 * Test if enemies upon exiting the screen trigger Game Over.
+![image](https://github.com/user-attachments/assets/14bf9f10-3d32-41ae-8d51-9a06f48e3502)
+Enemies upon exiting the screen trigger Game Over.
 * Test collisions between enemy projectiles and the player.
+![image](https://github.com/user-attachments/assets/6734578e-a52e-4716-8cb0-74be915c7c40)
+Collisions between enemy projectiles and the player work.
 
 **Main Menu**
 * Test the Main Menu and Level Selection are navigable.
+![image](https://github.com/user-attachments/assets/407042f4-e63a-43df-8376-e8f82c657ad8)
+![image](https://github.com/user-attachments/assets/d29981b4-c4c9-4025-b28e-f66d5f58cbb2)
+Main Menu and Level Selection are navigable.
 
 ###Level Cleared Screen
 * Test the Level Cleared screen appears only after the boss is defeated.
+![image](https://github.com/user-attachments/assets/b6a08ce3-1c69-4f0c-ba09-4537878f6975)
+Level Cleared screen appears only after the boss is defeated.
 * Test "Next Level" button to load the next scene.
+![image](https://github.com/user-attachments/assets/32e18f9b-512c-4d06-9683-794b47980c52)
+"Next Level" button to load the next scene.
 * Test if "Back to Menu" returns to the Main Menu.
+![image](https://github.com/user-attachments/assets/5bed8b01-736f-4fac-a4bd-0911b8379d38)
+"Back to Menu" returns to the Main Menu.
 
 **Pause Menu**
 * Test if ESC pauses the game.
-* Test if "Resume Game" resumes gameplay.
+![image](https://github.com/user-attachments/assets/7ef57db7-e60d-4e4b-a7d8-43e74adf2647)
+ESC pauses the game.
+* Test if "Continue" resumes gameplay.
+![image](https://github.com/user-attachments/assets/b8722313-ef99-4ca4-9c0d-150f50f5f963)
+"Continue" resumes gameplay.
 * Test the functionality of "Restart Level" and "Back to Menu" buttons.
+![image](https://github.com/user-attachments/assets/b2e984ed-256f-418f-a329-982f4637cab0)
+![image](https://github.com/user-attachments/assets/e04b1b44-4ef1-4bb8-9484-c33800ac64ae)
+"Restart Level" and "Back to Menu" buttons work
 
 **Game Over Screen**
 * Test if the Game Over screen appears when:
   * Player health reaches zero health.
+   ![image](https://github.com/user-attachments/assets/0044a358-aa55-4d27-b704-e67a40f790c6)
+   Game Over screen appears when player health reaches zero health.
   * An enemy hits the left boundary.
+   ![image](https://github.com/user-attachments/assets/ac942206-288a-41b1-89e5-909d2dda3e63)
+   Game Over screen appears when an enemy hits the left boundary
 
